@@ -1,1 +1,166 @@
-Start here to replace this in AI
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Semi Koleolu | Design Portfolio</title>
+<meta name="description" content="Portfolio of Semi Koleolu, an empathetic designer who believes good design can make the world more equal.">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+  // Theme follows the visitor's browser/OS setting (prefers-color-scheme).
+  tailwind.config = {
+    darkMode: 'media',
+    theme: {
+      extend: {
+        fontFamily: {
+          display: ['Fraunces', 'Georgia', 'serif'],
+          body: ['Inter', 'system-ui', 'sans-serif']
+        },
+        colors: {
+          paper: { DEFAULT: '#faf7f2', dark: '#14110f' },
+          card:  { DEFAULT: '#ffffff', dark: '#1f1b18' },
+          ink:   { DEFAULT: '#1f1b18', dark: '#f3ede4' },
+          soft:  { DEFAULT: '#57514b', dark: '#c9c0b4' },
+          line:  { DEFAULT: '#e4ddd2', dark: '#3a342f' },
+          accent:{ DEFAULT: '#b43a0a', dark: '#ff9f6b' }
+        }
+      }
+    }
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  section[id] { scroll-margin-top: 5rem; }
+</style>
+</head>
+<body class="bg-paper dark:bg-paper-dark text-ink dark:text-ink-dark font-body leading-relaxed antialiased">
+
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded focus:bg-accent focus:dark:bg-accent-dark focus:px-4 focus:py-2 focus:text-white focus:dark:text-black">Skip to content</a>
+
+<header class="sticky top-0 z-40 border-b border-line dark:border-line-dark bg-paper/90 dark:bg-paper-dark/90 backdrop-blur">
+  <div class="mx-auto flex max-w-5xl items-center justify-between px-6 h-16">
+    <a href="#home" class="font-display text-lg font-bold">semi koleolu</a>
+    <nav aria-label="Main">
+      <ul class="flex gap-5 sm:gap-8 text-sm font-medium">
+        <li><a class="text-soft dark:text-soft-dark hover:text-accent dark:hover:text-accent-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent dark:focus-visible:outline-accent-dark" href="#home">Home</a></li>
+        <li><a class="text-soft dark:text-soft-dark hover:text-accent dark:hover:text-accent-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent dark:focus-visible:outline-accent-dark" href="#portfolio">Portfolio</a></li>
+        <li><a class="text-soft dark:text-soft-dark hover:text-accent dark:hover:text-accent-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent dark:focus-visible:outline-accent-dark" href="#about">About</a></li>
+        <li><a class="text-soft dark:text-soft-dark hover:text-accent dark:hover:text-accent-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent dark:focus-visible:outline-accent-dark" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section id="home" class="mx-auto max-w-5xl px-6 pt-20 pb-16 sm:pt-28">
+    <p class="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-accent dark:text-accent-dark">Designer &amp; creative problem solver</p>
+    <h1 class="font-display text-4xl sm:text-6xl font-bold leading-tight max-w-3xl">Good design makes a more equal world.</h1>
+    <p class="mt-6 max-w-2xl text-lg text-soft dark:text-soft-dark">Semi is an empathetic explorer who puts himself in the shoes of others and thinks up creative solutions to their problems.</p>
+    <div class="mt-8 flex flex-wrap gap-4">
+      <a href="#portfolio" class="rounded-full bg-ink dark:bg-ink-dark px-6 py-3 text-sm font-semibold text-paper dark:text-paper-dark hover:bg-accent dark:hover:bg-accent-dark hover:text-white dark:hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent dark:focus-visible:outline-accent-dark">See my work</a>
+      <!-- TODO: put your résumé PDF in the repo and change href -->
+      <a href="resume.pdf" class="rounded-full border border-ink dark:border-ink-dark px-6 py-3 text-sm font-semibold hover:border-accent dark:hover:border-accent-dark hover:text-accent dark:hover:text-accent-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent dark:focus-visible:outline-accent-dark">Download résumé</a>
+    </div>
+  </section>
+
+  <section id="portfolio" class="border-t border-line dark:border-line-dark">
+    <div class="mx-auto max-w-5xl px-6 py-16">
+      <h2 class="font-display text-3xl font-bold mb-10">Portfolio</h2>
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+
+        <article class="overflow-hidden rounded-xl border border-line dark:border-line-dark bg-card dark:bg-card-dark">
+          <img class="aspect-[4/3] w-full object-cover" loading="lazy" width="612" height="544"
+               src="https://static.wixstatic.com/media/43576f_1aa5bec6fd0b493d9c8dadd8c3fc0e1c~mv2.jpg/v1/fit/w_612,h_544,q_90/43576f_1aa5bec6fd0b493d9c8dadd8c3fc0e1c~mv2.jpg"
+               alt="Inside Cambridge: page layout designed in Adobe InDesign">
+          <div class="p-5">
+            <h3 class="font-display text-xl font-semibold">Inside Cambridge</h3>
+            <p class="mt-1 text-sm font-medium text-accent dark:text-accent-dark">Adobe InDesign</p>
+            <!-- TODO: add 1-2 sentences: the brief, your role, the result -->
+          </div>
+        </article>
+
+        <article class="overflow-hidden rounded-xl border border-line dark:border-line-dark bg-card dark:bg-card-dark">
+          <img class="aspect-[4/3] w-full object-cover" loading="lazy" width="960" height="721"
+               src="https://static.wixstatic.com/media/43576f_345f45b9f1504c87b7433b687c846c31~mv2.jpg/v1/fill/w_960,h_721,fp_0.48_0.7,q_90/43576f_345f45b9f1504c87b7433b687c846c31~mv2.jpg"
+               alt="Mellifluous: An Untold Story, a Photoshop composition">
+          <div class="p-5">
+            <h3 class="font-display text-xl font-semibold">Mellifluous: An Untold Story</h3>
+            <p class="mt-1 text-sm font-medium text-accent dark:text-accent-dark">Adobe Photoshop</p>
+          </div>
+        </article>
+
+        <article class="overflow-hidden rounded-xl border border-line dark:border-line-dark bg-card dark:bg-card-dark">
+          <img class="aspect-[4/3] w-full object-cover" loading="lazy" width="960" height="721"
+               src="https://static.wixstatic.com/media/43576f_f4a543a851bf4e628c2eb7003a4d4c23~mv2.jpg/v1/fit/w_960,h_721,q_90/43576f_f4a543a851bf4e628c2eb7003a4d4c23~mv2.jpg"
+               alt="Love, Again?, a Photoshop composition">
+          <div class="p-5">
+            <h3 class="font-display text-xl font-semibold">Love, Again?</h3>
+            <p class="mt-1 text-sm font-medium text-accent dark:text-accent-dark">Adobe Photoshop</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="border-t border-line dark:border-line-dark">
+    <div class="mx-auto max-w-5xl px-6 py-16">
+      <h2 class="font-display text-3xl font-bold mb-6">About</h2>
+      <p class="max-w-2xl text-lg">Semi is an empathetic explorer who likes to put himself in the shoes of others and think of creative solutions to problems. He imagines a world where everyone is equal as a result of good design.</p>
+
+      <h3 class="font-display text-xl font-semibold mt-10 mb-4">What I bring to a team</h3>
+      <ul class="grid gap-4 sm:grid-cols-3">
+        <li class="rounded-xl border border-line dark:border-line-dark bg-card dark:bg-card-dark p-5">
+          <strong class="block">Empathy-led design</strong>
+          <span class="text-soft dark:text-soft-dark text-sm">I start from the people a design is for.</span>
+        </li>
+        <li class="rounded-xl border border-line dark:border-line-dark bg-card dark:bg-card-dark p-5">
+          <strong class="block">Layout &amp; print</strong>
+          <span class="text-soft dark:text-soft-dark text-sm">Editorial layouts in Adobe InDesign.</span>
+        </li>
+        <li class="rounded-xl border border-line dark:border-line-dark bg-card dark:bg-card-dark p-5">
+          <strong class="block">Visual storytelling</strong>
+          <span class="text-soft dark:text-soft-dark text-sm">Image composition in Adobe Photoshop.</span>
+        </li>
+      </ul>
+      <!-- TODO: add a short skills/education/experience list that matches the jobs you're applying for -->
+    </div>
+  </section>
+
+  <section id="contact" class="border-t border-line dark:border-line-dark">
+    <div class="mx-auto max-w-5xl px-6 py-16">
+      <h2 class="font-display text-3xl font-bold mb-6">Contact</h2>
+      <!-- TODO: replace YOUR-EMAIL@example.com -->
+      <form action="mailto:YOUR-EMAIL@example.com" method="post" enctype="text/plain" class="grid max-w-lg gap-5">
+        <div>
+          <label for="name" class="mb-1 block text-sm font-medium">Name</label>
+          <input id="name" name="name" type="text" required autocomplete="name" class="w-full rounded-lg border border-line dark:border-line-dark bg-card dark:bg-card-dark px-4 py-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent dark:focus-visible:outline-accent-dark">
+        </div>
+        <div>
+          <label for="email" class="mb-1 block text-sm font-medium">Email</label>
+          <input id="email" name="email" type="email" required autocomplete="email" class="w-full rounded-lg border border-line dark:border-line-dark bg-card dark:bg-card-dark px-4 py-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent dark:focus-visible:outline-accent-dark">
+        </div>
+        <div>
+          <label for="message" class="mb-1 block text-sm font-medium">Message</label>
+          <textarea id="message" name="message" rows="5" required class="w-full rounded-lg border border-line dark:border-line-dark bg-card dark:bg-card-dark px-4 py-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent dark:focus-visible:outline-accent-dark"></textarea>
+        </div>
+        <button type="submit" class="justify-self-start rounded-full bg-ink dark:bg-ink-dark px-6 py-3 text-sm font-semibold text-paper dark:text-paper-dark hover:bg-accent dark:hover:bg-accent-dark hover:text-white dark:hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent dark:focus-visible:outline-accent-dark">Send message</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="border-t border-line dark:border-line-dark">
+  <div class="mx-auto max-w-5xl px-6 py-8 text-sm text-soft dark:text-soft-dark">
+    &copy; <span id="yr">2026</span> Semi Koleolu
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
